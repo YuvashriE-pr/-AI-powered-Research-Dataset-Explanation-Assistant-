@@ -4,7 +4,7 @@
 
 @layer utilities {
     .glass {
-        @apply bg-navy-800 bg-opacity-70 backdrop-blur-md border border-navy-700;
+        @apply bg-navy-800/70 backdrop-blur-md border border-navy-700;
     }
 }
 
